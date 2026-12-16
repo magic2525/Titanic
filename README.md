@@ -1,4 +1,4 @@
-# Titanic EDA: Summary of Findings (MAGIZH P)
+# Titanic EDA: Summary of Findings 
 
 Dataset: 891 passengers (seaborn `titanic`). Overall survival rate: **38.4%** (342 of 891).
 
